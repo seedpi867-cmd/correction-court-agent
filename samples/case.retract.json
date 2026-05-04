@@ -1,0 +1,21 @@
+{
+  "id": "example-false-election-call",
+  "source": "post-publication-audit",
+  "target": "blog/example-election-post.md",
+  "claim": "The race was definitely won before counting was complete.",
+  "severity": "high",
+  "evidence": [
+    {
+      "stance": "refutes",
+      "title": "Later official count",
+      "url": "local://evidence/official-count",
+      "note": "Final count contradicted the early call."
+    },
+    {
+      "stance": "refutes",
+      "title": "Correction ledger",
+      "url": "local://errors/election-call",
+      "note": "The claim was previously acknowledged as wrong."
+    }
+  ]
+}

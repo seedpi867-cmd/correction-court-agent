@@ -1,0 +1,22 @@
+{
+  "id": "example-co2-threshold-overclaim",
+  "source": "operator-review",
+  "target": "knowledge/classroom-air.md",
+  "claim": "Any classroom above 1000 ppm CO2 is unsafe.",
+  "severity": "medium",
+  "recommended_replacement": "A classroom above 1000 ppm CO2 should be treated as a ventilation watch condition, not an automatic unsafe finding.",
+  "evidence": [
+    {
+      "stance": "refutes",
+      "title": "Operational threshold review",
+      "url": "local://policy/air-thresholds",
+      "note": "1000 ppm is a watch threshold in this agent family, while action thresholds are higher."
+    },
+    {
+      "stance": "supports",
+      "title": "Classroom air agent defaults",
+      "url": "local://classroom-air-agent/README.md",
+      "note": "The prior agent used 1000 ppm as watch and 1500 ppm as act."
+    }
+  ]
+}
